@@ -336,13 +336,13 @@ function setupIzinForm() {
         // Prepare WhatsApp message
         const whatsappNumber = appData.settings.whatsappNumber;
         const message = encodeURIComponent(
-            `*PENGAJUAN IZIN GURU - SMAI DRM*\n\n` +
+            `*ASSSALAMU'ALAIKUM WR WB. MOHON IZIN BAPAK SAYA MENGAJUKAN IZIN GURU - SMAI DRM*\n\n` +
             `Nama: ${nama}\n` +
             `Mata Pelajaran: ${mapel}\n` +
             `Alasan Izin: ${alasan}\n` +
             `Tanggal: ${formatTanggalIndonesia(tanggal)}\n` +
             `Keterangan: ${keterangan || '-'}\n\n` +
-            `_Dikirim dari Papan Informasi Digital_`
+            `_TERIMAKASIH ATAS PERHATIANNYA WASSALAMUALAIKUM WR WB_`
         );
         
         // Open WhatsApp
