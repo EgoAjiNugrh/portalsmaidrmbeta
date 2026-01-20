@@ -56,15 +56,15 @@ const defaultData = {
     
     // Informasi Lain
     kontak: {
-        kepsek: "081234567890",
-        tataUsaha: "081345678901"
+        kepsek: "082157718174",
+        tataUsaha "081351725620"
     },
     
     // Settings
     settings: {
-        jamSekolah: "07:00 - 15:00",
-        hariSekolah: "Senin - Jumat",
-        whatsappNumber: "6281234567890"
+        jamSekolah: "07:00 - 14:00",
+        hariSekolah: "Senin - Sabtu",
+        whatsappNumber: "6282157718174"
     },
     
     // Metadata
